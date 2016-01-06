@@ -20,6 +20,6 @@ Na apresentação dos resultados dispensaça-se a listagem de licenças da famí
 
 | nivel                               | apresentação                               |
 | ----------------------------------- |--------------------------------------------|
-| 1. licenças agregadas em familias   | cada familia com seu grau e seu percentual |
-| 2. familias agregadas em escopos    | cada escopo com seu grau médio e seu percentual |
+| 1. licenças agregadas em familias   | cada familia com seu grau e seu percentual totalizado |
+| 2. familias agregadas em escopos    | cada escopo com seu grau médio e seu percentual totalizado|
 | 3. escopos agregados em média ponderada | média ponderada final                  |
