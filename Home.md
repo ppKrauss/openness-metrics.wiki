@@ -14,9 +14,9 @@ Quando *N* é 1, 2 ou 3 a apresentação de *P* pode se fazer por uma simples ta
 
 Ao agregar as licenças nas respectivas famílias, também é possível associar à família um *grau de abertura*. O conjunto agregado se torna algo como 
 
-> Q = {(familia1,{licença11,licença11,...,licençaM1},qt11+q12+...qM1,p11+p12+...+pM1), (familia2,...), ...}
+> Q = {(familia1,grau1,{licença11,licença11,...,licençaM1},qt11+q12+...qM1,p11+p12+...+pM1), (familia2,grau2,{...},...), ...}
 
-
+Na apresentação dos resultados dispensaça-se a listagem de licenças da família, bastam o nome da família, o seu grau e o percentual de documentos. 
 
 | nivel                               | apresentação                               |
 | ----------------------------------- |--------------------------------------------|
